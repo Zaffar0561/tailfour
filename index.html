@@ -9,16 +9,14 @@
 
 </head>
 
-<body class="bg-white-100">
-
-    <!-- STEP 3: Navbar -->
-    <nav class="bg-white p-4 shadow-md text-lg font-bold sticky top-0 z-50">
+<body class="bg-white-100 pt-16">
+    <!-- top nav bar -->
+    <nav class="bg-white justify-between p-4 shadow-md text-lg font-bold fixed top-0 w-full z-50">
         <div class="max-w-7xl mx-auto px-4 flex items-center justify-between">
             <img src="./images/ST and Others/ST-Transparent-Logo-Final-2-3-480x176.png" width="200"
                 alt="Standard Touch Logo" class="cursor-pointer">
-
-            <!-- Desktop Menu -->
-            <div class="hidden lg:flex space-x-8 text-gray-800">
+            <!-- desktop view  -->
+            <div class=" hidden lg:flex space-x-8 text-gray-800 ml-7">
                 <a href="#" class="hover:text-red-600 transition duration-300">Home</a>
                 <a href="#" class="hover:text-red-600 transition duration-300">About Us</a>
                 <a href="#" class="hover:text-red-600 transition duration-300">Services</a>
@@ -60,46 +58,45 @@
         </div>
     </nav>
 
-    <!-- STEP 4: Hero goes here -->
-
-    <section class="relative h-[60vh] flex items-center">
+    <section class="relative h-[50vh] md:h-[60vh] flex items-center">
         <img src="./images/BG's/IT-companies-scaled-1270x675-1.jpeg" alt="Hero Background"
             class="absolute inset-0 w-full h-full object-cover">
-        <!-- Dark Overlay -->
         <div class="absolute inset-0 bg-black/55"></div>
-        <!-- Content -->
         <div class="relative z-10 max-w-7xl mx-auto px-4 text-white">
-            <p class="text-red-400 font-semibold text-2xl mb-2">Full-Service E-solution Company</p>
-            <h1 class="text-4xl md:text-6xl font-bold leading-tight">
-                Creative & Intelligent People help<br>Growing Business.
-            </h1>
-            <p class="text-1xl mt-6 text-gray-200 max-w-5xl">
+            <p class="text-red-400 font-semibold text-xl md:text-2xl mb-2">Full-Service E-solution Company</p>
+            <h1 class="text-3xl md:text-6xl font-bold leading-tight">Creative & Intelligent People help Growing
+                Business.</h1>
+            <p class="text-base md:text-xl mt-4 md:mt-6 text-gray-200 max-w-full md:max-w-5xl">
                 We offer affordable best quality services. Most of our time goes in understanding your business
                 objectives, defining the problem and finally designing and producing the best possible solution.
             </p>
-            <div class="mt-8 ml-7 flex gap-12">
+            <div class="mt-6 md:mt-8 flex flex-col md:flex-row gap-4">
                 <a href="#"
-                    class="border-2 border-white bg-red-600 text-white px-6 py-3 rounded-full font-semibold hover:bg-red-800 transition">
-                    Get a Quote
-                </a>
+                    class="border-2 border-white bg-red-600 text-white px-6 py-3 rounded-full font-semibold text-center">Get
+                    a Quote</a>
                 <a href="#"
-                    class="border-2 border-white text-white px-6 py-3 rounded-full font-semibold hover:bg-white hover:text-black transition">
-                    Contact Us
-                </a>
+                    class="border-2 border-white text-white px-6 py-3 rounded-full font-semibold text-center">Contact
+                    Us</a>
             </div>
         </div>
     </section>
-    <!-- STEP 5: Services Cards go here -->
     <!-- SERVICES CARDS -->
-    <!-- website card -->
-    <section class="py-8 ">
+    <section class="relative py-10">
         <div class="text-center mb-10">
-            <h1 class="text-3xl font-semibold md:text-black-600">What We Offer</h1>
-
+            <h1 class="text-3xl font-bold text-white">What We Offer</h1>
         </div>
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5">
-            <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition hover:-translate-y-1">
-
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 px-5">
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="w-16 h-16 mx-auto   flex items-center  mb-4">
+                    <svg width="200" height="200" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="100" cy="90" r="44" fill="none" stroke="#378ADD" stroke-width="2.5" />
+                        <ellipse cx="100" cy="90" rx="20" ry="44" fill="none" stroke="#378ADD" stroke-width="1.5" />
+                        <line x1="56" y1="72" x2="144" y2="72" stroke="#378ADD" stroke-width="1.2" />
+                        <line x1="56" y1="90" x2="144" y2="90" stroke="#378ADD" stroke-width="1.5" />
+                        <line x1="56" y1="108" x2="144" y2="108" stroke="#378ADD" stroke-width="1.2" />
+                        <polygon points="112,70 112,92 117,87 120,96 123,95 120,86 126,86" fill="#185FA5" />
+                    </svg>
+                </div>
                 <h3 class="text-lg font-semibold mb-2">Website Design</h3>
                 <p class="text-sm text-gray-600">Affordable & Quality websites that offer the best return on your
                     investment.</p>
@@ -107,142 +104,181 @@
             <!-- app card -->
 
             <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition hover:-translate-y-1">
-
+                <div class="w-16 h-16 mx-auto   flex items-center justify-center mb-4">
+                    <svg width="200" height="220" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+                        <rect x="64" y="20" width="72" height="120" rx="12" fill="#185FA5" />
+                        <rect x="70" y="34" width="60" height="88" rx="6" fill="#E6F1FB" />
+                        <rect x="86" y="26" width="28" height="5" rx="2.5" fill="#0C447C" />
+                        <circle cx="100" cy="132" r="5" fill="#0C447C" />
+                        <rect x="75" y="40" width="18" height="18" rx="4" fill="#378ADD" />
+                        <rect x="97" y="40" width="18" height="18" rx="4" fill="#53B09E" />
+                        <rect x="119" y="40" width="8" height="18" rx="3" fill="#EF9F27" />
+                        <rect x="75" y="62" width="18" height="18" rx="4" fill="#EF9F27" />
+                        <rect x="97" y="62" width="18" height="18" rx="4" fill="#E24B4A" />
+                        <rect x="119" y="62" width="8" height="18" rx="3" fill="#378ADD" />
+                        <polygon points="84,89 84,109 102,99" fill="#185FA5" />
+                    </svg>
+                </div>
                 <h3 class="text-lg font-semibold mb-2">App Development</h3>
-                <p class="text-sm text-gray-600">Affordable & professionally built user-friendly apps for business users
-                    and
-                    for personal devices for android and ios.</p>
+                <p class="text-sm text-gray-600">Affordable & professionally built user-friendly apps for business
+                    users and for personal devices for android and ios.</p>
             </div>
-            <!-- Dgm -->
-
-            <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition hover:-translate-y-1">
-
+            <!-- dgm -->
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="w-16 h-16 mx-auto   flex items-center justify-center mb-4">
+                    <svg width="200" height="220" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
+                        <!-- Megaphone body -->
+                        <path d="M30,72 L30,98 L52,98 L52,112 Q52,124 64,124 Q76,124 76,112 L76,98 L112,118 L112,52 Z"
+                            fill="#0F6E56" />
+                        <!-- Megaphone bell -->
+                        <ellipse cx="112" cy="85" rx="16" ry="33" fill="#1D9E75" />
+                        <!-- Signal arcs -->
+                        <path d="M132,68 Q144,85 132,102" fill="none" stroke="#5DCAA5" stroke-width="2.5"
+                            stroke-linecap="round" />
+                        <path d="M142,60 Q160,85 142,110" fill="none" stroke="#5DCAA5" stroke-width="2"
+                            stroke-linecap="round" opacity="0.7" />
+                        <path d="M152,52 Q176,85 152,118" fill="none" stroke="#9FE1CB" stroke-width="1.5"
+                            stroke-linecap="round" opacity="0.5" />
+                        <!-- Sparkle dots -->
+                        <circle cx="66" cy="36" r="3.5" fill="#EF9F27" />
+                        <circle cx="50" cy="26" r="2.5" fill="#EF9F27" opacity="0.7" />
+                        <circle cx="84" cy="30" r="2" fill="#EF9F27" opacity="0.6" />
+                        <!-- Mini analytics bars -->
+                        <rect x="34" y="84" width="6" height="10" rx="1" fill="#085041" />
+                        <rect x="42" y="78" width="6" height="16" rx="1" fill="#085041" />
+                        <rect x="50" y="82" width="6" height="12" rx="1" fill="#085041" />
+                    </svg>
+                </div>
                 <h3 class="text-lg font-semibold mb-2">Digital Marketing</h3>
-                <p class="text-sm text-gray-600">If your business is not online, you are missing out on something which
-                    is
-                    great and is necessary, we offer services to strategically scale your business in this online highly
-                    competitive market.</p>
+                <p class="text-sm text-gray-600">If your business is not online, you are missing out on something
+                    which is great and is necessary, we offer services to strategically scale your business in this
+                    online highly competitive market.</p>
             </div>
-            <!-- erp -->
-            <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition hover:-translate-y-1">
+            <!-- erp  -->
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <svg class="mx-auto" width="80" height="80" viewBox="0 0 200 220" xmlns="http://www.w3.org/2000/svg">
 
+                    <!-- Bottom-left block -->
+                    <rect x="22" y="100" width="30" height="30" rx="4" fill="#2563EB" />
+                    <!-- Bottom-right block -->
+                    <rect x="58" y="100" width="30" height="30" rx="4" fill="#0EA5E9" />
+                    <!-- Top-center block -->
+                    <rect x="40" y="64" width="30" height="30" rx="4" fill="#1D4ED8" />
+
+                    <!-- Connector lines -->
+                    <line x1="40" y1="94" x2="52" y2="100" stroke="#93C5FD" stroke-width="1.5" />
+                    <line x1="70" y1="94" x2="62" y2="100" stroke="#93C5FD" stroke-width="1.5" />
+
+                    <!-- ERP wordmark -->
+                    <text x="22" y="158" font-family="Arial, sans-serif" font-size="30" font-weight="700"
+                        letter-spacing="-0.5" fill="#1D4ED8">ERP</text>
+
+                    <!-- Tagline -->
+                    <text x="22" y="174" font-family="Arial, sans-serif" font-size="7" font-weight="400"
+                        letter-spacing="1.5" fill="#64748B">ENTERPRISE RESOURCE</text>
+                    <text x="22" y="184" font-family="Arial, sans-serif" font-size="7" font-weight="400"
+                        letter-spacing="1.5" fill="#64748B">PLANNING</text>
+
+                    <!-- Underline accent -->
+                    <rect x="22" y="189" width="116" height="1.5" rx="1" fill="#0EA5E9" />
+
+                </svg>
                 <h3 class="text-lg font-semibold mb-2">ERP Solutions</h3>
                 <p class="text-sm text-gray-600">Here for you to integrate multiple functions of departments of your
                     business into one single computing software making things super easy.</p>
             </div>
-
-
         </div>
-
-
+        </div>
     </section>
 
 
     <!-- STEP 6: About/Stats go here -->
-    <section class="py-10">
-        <div class="bg-gray-200 max-w-7xl mx-auto px-5">
-            <div class="grid md:grid-cols-2 gap-20 justify-between items-center">
-                <div>
-                    <h2 class=" font-bold mt-2 mb-2">Best Website Design and Development Company in Saudi
-                        Arabia</h2>
-                    <h1 class="text-red-600 mt-2 font-semibold text-4xl p-2 px-1">In Field since 15+ Years</h1>
-                    <p class="text-gray-600 mt-2 text-1xl p-2 px-1">
-                        The best website design & development company Saudi Arabia with quality web development, app
-                        development,
-                        and ERP solution services. Most of our time goes in understanding your business objectives,
-                        defining the
-                        problem and finally designing and producing the best possible solution. Your online presence can
-                        offer you
-                        the best return for your investment, if done correctly.
-                    </p>
-                </div>
-
-                <div>
-                    <img src="./images/BG's/online-company-registration-india-1.jpg" alt="About Us"
-                        class=" w-full h-auto object-cover">
-                </div>
+    <section class="py-10 bg-white">
+        <!-- Paragraph -->
+        <div class="text-center mb-8">
+            <h2 class="text-red-600 font-bold text-4xl mb-2">Best Website Design & Development Company Saudi Arabia and
+                Digital Marketing Company</h2>
+            <h1 class="text-gray-800 font-bold text-4xl mb-4">In Field since 15+ Years</h1>
+            <p class="text-gray-600 text-lg  mx-auto">
+                The best website design & development company Saudi Arabia with quality web development, app
+                development, and ERP solution services. Most of our time goes in understanding your business objectives,
+                defining the problem and finally designing and producing the best possible solution. Your online
+                presence can offer you the best return for your investment, if done correctly.
+            </p>
+        </div>
+        <!-- Full Width Image -->
+        <div class="w-full">
+            <img src="./images/BG's/IMG-20160603-WA0006.jpeg" alt="About Us" class="w-full h-96 object-cover">
+        </div>
+        <!-- Stats Row -->
+        <div class="grid md:grid-cols-4 gap-4 bg-black p-4 text-center justify-center mx-auto rounded-xl ">
+            <div class="text-center  mt-4">
+                <p class="text-4xl font-bold text-white ">750+</p>
+                <p class="text-4xl text-gray-500 font-semibold mt-1">Projects Completed</p>
             </div>
+            <div class="text-center mt-4">
+                <p class="text-4xl font-bold text-white">18+</p>
+                <p class="text-4xl text-gray-500 font-semibold mt-1">Years of Experience</p>
+            </div>
+            <div class="text-center mt-4">
+                <p class="text-4xl font-bold text-white">10+</p>
+                <p class="text-4xl text-gray-500 font-semibold mt-1">Services We Provide</p>
+            </div>
+            <div class="justify-center items-center">
+                <img src="./images/ST and Others/ST-Transparent-Logo-Final-1.png" alt="" width="200px"
+                    class="mt-4 mx-auto">
 
-            <!-- Stats Row -->
-            <div class="grid md:grid-cols-4 gap-4 mt-12 bg-purple-200 p-4">
-                <div class="text-center">
-                    <p class="text-4xl md:text-5xl font-bold text-red-600 ">500+</p>
-                    <p class="text-sm text-gray-500 font-semibold mt-1">Projects Completed</p>
-                </div>
-                <div class="text-center">
-                    <p class="text-4xl md:text-5xl font-bold text-red-600">15+</p>
-                    <p class="text-sm text-gray-500 font-semibold mt-1">Years of Experience</p>
-                </div>
-                <div class="text-center">
-                    <p class="text-4xl md:text-5xl font-bold text-red-600">20+</p>
-                    <p class="text-sm text-gray-500 font-semibold mt-1">Services We Provide</p>
-                </div>
-                <div class="text-center">
-                    <p class="text-4xl md:text-5xl font-bold text-red-600">100+</p>
-                    <p class="text-sm text-gray-500  font-semibold mt-1">Happy Clients</p>
-                </div>
             </div>
         </div>
     </section>
-    <!-- STEP 7: Portfolio goes here -->
+    </div>
+    </div>
+    </div>
+    </section>
     <!-- PORTFOLIO -->
     <section class="py-8">
         <div class="max-w-7xl mx-auto px-4">
             <div class="text-center mb-10">
-                <h1 class="text-3xl md:text-4xl text-red-600 p-2 px-1 font-bold">Projects we worked on</h1>
-                <h2 class="text-3xl md:text-4xl font-bold">Our Premium Clients</h2>
+                <h1 class="text-1xl md:text-2xl text-red-600 p-2 px-1 font-bold">Projects we worked on</h1>
             </div>
             <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8 ">
 
-                <!-- Project 1 -->
                 <div class=" shadow-lg">
                     <img src="./images/Portfolio Logo's/Nanu-guari-Mast-final-1-1.png" alt="Naanu Gauri"
                         class="w-full h-50 ">
-                    <div class="p-3">
-                        <h3 class="text-lg text-center font-bold mb-2">Naanu Gauri</h3>
-                        <p class="text-lg text-center text-gray-600 mb-4">Leading news website of India with over
-                            10,000+ visitors
-                            everyday.</p>
-                    </div>
+
                 </div>
 
-                <!-- Project 2 -->
+
                 <div class="shadow-lg ">
                     <img src="./images/Portfolio Logo's/2021-02-12-1.png" alt="Pristine Organics" class="w-full h-50">
-                    <div class="p-3">
-                        <h3 class="text-lg text-center font-bold mb-2">Pristine Organics</h3>
-                        <p class="text-lg text-center text-gray-600 mb-4">E-commerce website with 500+ organic products.
-                        </p>
-                    </div>
+
                 </div>
 
-                <!-- Project 3 -->
                 <div class="shadow-lg ">
-                    <img src="./images/Portfolio Logo's/LOGO-1-3.png" alt="Qobolak" class="w-full h-48 ">
-                    <div class="p-3">
-                        <h3 class="text-lg text-center font-bold mb-2">Qobolak</h3>
-                        <p class="text-lg text-center text-gray-600 mb-4">Study Abroad platform placing thousands of
-                            students in
-                            top universities.</p>
-                    </div>
-                </div>
-                <!-- project-4 -->
-                <div class=" shadow-lg">
-                    <img src="./images/Portfolio Logo's/shaheem-logo-1.png" alt="Shaheem" class="w-full h-50 ">
-                    <div class="p-3">
-                        <h3 class="text-lg text-center font-bold mb-2">Shaheen</h3>
-                        <p class="text-lg text-center text-gray-600 mb-4">A prominent educational network renowned for
-                            its
-                            coaching and residential campuses.</p>
-                    </div>
+                    <img src="./images/Portfolio Logo's/shaheem-logo-1.png" alt="shaheem-logo" class="w-full h-50">
+
                 </div>
 
+                <div class="shadow-lg ">
+                    <img src="./images/Portfolio Logo's/SIO_logo_new-400x1001-1.png" alt="sio-logo" class="w-full h-50">
+
+                </div>
+
+
+            </div>
+
+        </div>
+        <div class="text-center mt-14">
+            <a href="#" class="bg-red-600 text-white px-8 py-4  font-semibold text-2xl">Full Portfolio</a>
+        </div>
+        </div>
     </section>
-    <!-- STEP 8: Services List goes here -->
     <!-- SERVICES LIST -->
     <section class="py-10 bg-gray-50">
         <div class="max-w-7xl mx-auto px-4">
             <div class="text-center mb-6">
+                <h1 class="text-1xl md:text-2xl text-red-600 p-2 px-1 font-bold">Servicwe list</h1>
                 <h2 class="text-3xl md:text-4xl font-bold">What Are We Offering?</h2>
             </div>
             <div class="grid grid-cols-2 md:grid-cols-4 gap-6 ">
@@ -334,87 +370,89 @@
     </section>
 
 
-    <!-- STEP 9: Client Logos go here -->
-    <!-- CLIENT LOGOS -->
-    <section class=" py-10 bg-gray-50 overflow-hidden">
-        <div class=" max-w-4xl mx-auto px-4 py-4  shadow-lg">
+
+
+    <!-- CASE STUDIES -->
+    <section class="py-10">
+        <div class="max-w-7xl mx-auto px-4">
             <div class="text-center mb-10">
-                <h2 class="text-3xl md:text-4xl font-bold">Our Premium Clients</h2>
+                <h1 class="text-1xl md:text-2xl text-red-600 p-2 px-1 font-bold">Portfolio</h1>
+                <h2 class="text-3xl md:text-4xl font-bold">Case Study of Standard Touch Premium projects</h2>
             </div>
-            <div class="relative overflow-hidden">
-                <div class="flex gap-2 sm:grid-rows-4 sm:grid-cols-4 justify-center cursor-pointer">
-
-
-                    <img src="./images/Portfolio Logo's/Nanu-guari-Mast-final-1-1.png"
-                        class="h-12 grayscale hover:grayscale-0 transition flex-shrink-0">
-
-                    <img src="./images/Portfolio Logo's/shaheem-logo-1.png"
-                        class="h-12 grayscale hover:grayscale-0 transition flex-shrink-0">
-
-                    <img src="./images/Portfolio Logo's/LOGO-1-3.png"
-                        class="h-12 grayscale hover:grayscale-0 transition flex-shrink-0">
-
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="shadow-lg">
+                    <img src="./images/Portfolio Logo's/Nanu-guari-Mast-final-1-1.png" alt="Naanu Gauri"
+                        class="w-full h-40 object-contain bg-gray-100 p-4">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold mb-2">Naanu Gauri</h3>
+                        <p class="text-gray-600 mb-4">Nanugauri is leading news website of india with over 10000+
+                            Vistors everyday.</p>
+                    </div>
+                </div>
+                <div class="shadow-lg">
+                    <img src="./images/Portfolio Logo's/2021-02-12-1.png" alt="Pristine Organics"
+                        class="w-full h-40 object-contain bg-gray-100 p-4">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold mb-2">Pristine Organics</h3>
+                        <p class="text-gray-600 mb-4">Pristine organics is an e-commerce website with 500+ organics
+                            products. Pristine Organics was founded to bridge this gap in nutrition and reconnect us to
+                            foods that sustain and nourish us.</p>
+                    </div>
+                </div>
+                <div class="shadow-lg">
+                    <img src="./images/Portfolio Logo's/LOGO-1-3.png" alt="Qobolak"
+                        class="w-full h-40 object-contain bg-gray-100 p-4">
+                    <div class="p-4">
+                        <h3 class="text-xl font-bold mb-2">Qobolak</h3>
+                        <p class="text-gray-600 mb-4">Qobolak Study Abroad has placed thousands of international
+                            students in top universities around the world. We are committed to helping thousands more
+                            with our range of specialist education, training and consultancy services.</p>
+                    </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <!-- STEP 10: Footer goes here -->
-    <!-- FOOTER -->
-    <footer class="bg-gray-700 text-white py-16">
+
+    <!-- Footer -->
+
+    <footer style="background:#1a0305; color:#fff;" class=" text-white py-10">
+
         <div class="max-w-7xl mx-auto px-4">
-            <div class=" grid grid-cols-1 sm:grid-cols-2 md:grid-cols-4 gap-8">
-
-                <!-- Location 1: Al Jubail -->
+            <div class="grid grid-cols-4 gap-8">
                 <div>
-
                     <h3 class="font-semibold text-lg mb-2">Al Jubail</h3>
                     <p class="text-sm text-gray-400">Near Shifa Polyclinic, Building No-4482, Al Taiseer Street, Safar
-                        Dist, Al
-                        Jubail 35514, Saudi Arabia</p>
-                    <p class="text-sm text-gray-400 mt-2">Tel: <a href="tel:+966582063855" class="hover:text-white">+966
-                            58 206
-                            3855</a></p>
+                        Dist, Al Jubail 35514, Saudi Arabia</p>
+                    <p class="text-sm text-gray-400 mt-2">Tel: +966 58 206 3855</p>
                 </div>
 
-                <!-- Location 2: Riyadh -->
+
                 <div>
                     <h3 class="font-semibold text-lg mb-2">Riyadh</h3>
                     <p class="text-sm text-gray-400">P.O. Box 385038, Riyadh 11355, Saudi Arabia</p>
-                    <p class="text-sm text-gray-400 mt-2">Tel: <a href="#" class="hover:text-white">+966 59 115 3847</a>
-                    </p>
+                    <p class="text-sm text-gray-400 mt-2">Tel: +966 59 115 3847 +966 560916906</p>
                 </div>
-
-                <!-- Location 3: UAE -->
                 <div>
                     <h3 class="font-semibold text-lg mb-2">UAE</h3>
                     <p class="text-sm text-gray-400">712, Sunshine Building, Al Garhoud, Dubai. Near Airport Road</p>
-                    <p class="text-sm text-gray-400 mt-2">Tel: <a href="#" class="hover:text-white">+971 50 910 8646</a>
-                    </p>
+                    <p class="text-sm text-gray-400 mt-2">Tel: +971 50 910 8646</p>
                 </div>
-
-                <!-- Location 4: Jeddah -->
                 <div>
                     <h3 class="font-semibold text-lg mb-2">Jeddah</h3>
                     <p class="text-sm text-gray-400">Zahran Business Center, Prince Sultan Rd, As Salamah, Jeddah 23525,
-                        Saudi
-                        Arabia</p>
-                    <p class="text-sm text-gray-400 mt-2">Tel: <a href="#" class="hover:text-white">+966 59 054 7780</a>
-                    </p>
+                        Saudi Arabia</p>
+                    <p class="text-sm text-gray-400 mt-2">Tel: +966 59 054 7780</p>
                 </div>
-
             </div>
-
-            <!-- Bottom Bar -->
-            <div class=" border-gray-700 mt-12 pt-6 flex flex-col md:flex-row p-2 justify-center  ">
-                <p class="text-lg text-gray-500">Copyright Standard Touch | e-Solutions | All rights Reserved</p>
+            <div class="mt-10 pt-6 border-t border-gray-600 text-center">
+                <p class="text-gray-500">Copyright Standard Touch | e-Solutions | All rights Reserved</p>
+                <div class="mt-3 flex gap-4 justify-center">
+                    <a href="#" class="text-gray-500 hover:text-white">Privacy Policy</a>
+                    <a href="#" class="text-gray-500 hover:text-white">Terms &amp; Conditions</a>
+                    <a href="#" class="text-gray-500 hover:text-white">Refund Policy</a>
+                </div>
             </div>
-            <div class="flex gap-4 mt-4 md:mt-0 items-center justify-center ">
-                <a href="#" class="text-lg text-gray-500 hover:text-white transition">Privacy Policy</a>
-                <a href="#" class="text-lg text-gray-500 hover:text-white transition">Terms &amp; Conditions</a>
-                <a href="#" class="text-lg text-gray-500 hover:text-white transition">Refund Policy</a>
-            </div>
-        </div>
         </div>
     </footer>
     <script>
